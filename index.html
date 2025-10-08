@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>Chamado da Floresta</title>
+</head>
+<body>
+    <main>
+        <!-- Passo 0 -->
+        <div class="passo ativo" id="passo-0">
+            <img src="img/elfa-sonhando.png" alt="Uma elfa sonhando na floresta">
+            <p>Durante a noite, a jovem elfa tem um sonho misterioso: uma fênix ferida aparece entre as árvores, pedindo ajuda com o olhar. Ao acordar, ela sente que precisa fazer algo para salvá-la.</p>
+            <button class="btn-proximo" data-proximo="1">Procurar a anciã da aldeia</button>
+            <button class="btn-proximo" data-proximo="2">Entrar direto na floresta</button>
+        </div>
+
+        <!-- Passo 1 -->
+        <div class="passo" id="passo-1">
+            <p>A anciã da aldeia a recebe com sabedoria e entrega um antigo mapa da floresta encantada, indicando o caminho até o último refúgio das fênix.</p>
+            <button class="btn-proximo" data-proximo="3">Seguir pelo caminho indicado no mapa</button>
+            <button class="btn-proximo" data-proximo="4">Ignorar o mapa e ir por conta própria</button>
+        </div>
+
+        <!-- Passo 2 -->
+        <div class="passo" id="passo-2">
+            <p>Sem preparação, a elfa entra na floresta. O caminho se torna confuso e ela se perde entre árvores sombrias.</p>
+            <button class="btn-proximo" data-proximo="5">Tentar encontrar o caminho de volta</button>
+            <button class="btn-proximo" data-proximo="1">Procurar ajuda da anciã</button>
+        </div>
+
+        <!-- Passo 3 -->
+        <div class="passo" id="passo-3">
+            <img src="img/caminho-rio.png" alt="O rio brilhante na floresta">
+            <p>Seguindo o mapa, ela encontra um rio brilhante que divide a floresta em dois caminhos.</p>
+            <button class="btn-proximo" data-proximo="6">Seguir pelo caminho à esquerda</button>
+            <button class="btn-proximo" data-proximo="7">Seguir pelo caminho à direita</button>
+        </div>
+
+        <!-- Passo 4 -->
+        <div class="passo" id="passo-4">
+            <p>Sem seguir o mapa, ela se perde e passa horas vagando. Ao anoitecer, ela se arrepende e decide voltar para a aldeia.</p>
+        </div>
+
+        <!-- Passo 5 -->
+        <div class="passo" id="passo-5">
+            <p>Depois de muito esforço, ela encontra uma clareira com um símbolo antigo gravado no chão, que aponta para a aldeia.</p>
+            <button class="btn-proximo" data-proximo="1">Voltar para a aldeia</button>
+        </div>
+
+        <!-- Passo 6 -->
+        <div class="passo" id="passo-6">
+            <p>O caminho à esquerda leva a uma cachoeira escondida. Lá, a elfa encontra a fênix ferida!</p>
+            <button class="btn-proximo" data-proximo="8">Ajudar a fênix</button>
+        </div>
+
+        <!-- Passo 7 -->
+        <div class="passo" id="passo-7">
+            <p>O caminho à direita termina em um pântano. A elfa sente que não é o lugar certo.</p>
+            <button class="btn-proximo" data-proximo="6">Voltar e tentar o outro caminho</button>
+        </div>
+
+        <!-- Passo 8 -->
+        <div class="passo" id="passo-8">
+            <img src="img/elfa-fenix.png" alt="A elfa ajudando a fênix ferida">
+            <p>Com cuidado, ela cura as feridas da fênix, que renasce em chamas e a presenteia com uma pena mágica como prova de gratidão. 🌸</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
